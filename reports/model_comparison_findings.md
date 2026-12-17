@@ -5,7 +5,7 @@
 Compare an explainable rule-based risk scorecard with Logistic Regression for prioritising potentially fraudulent transactions under limited review capacity.
 
 ## 2. Validation Method
-Both models were evaluated using three chronological walk-forward folds. Each model was trained or configured using development-period information and evaluated on a subsequent unseen period.
+Both approaches were evaluated on three later time periods. Logistic Regression was fitted on each development period. The scorecard uses four fixed, equal-weight indicators chosen during exploratory analysis.
 
 ## 3. Average Performance
 
@@ -32,3 +32,4 @@ Use Logistic Regression as the stronger predictive benchmark and retain the rule
 - Performance is based on historical offline evaluation, not live deployment.
 - Expected results at tied risk scores use proportional allocation.
 - Fraud capture does not represent confirmed financial losses prevented.
+- Scorecard indicators may have been informed by data from the test periods, so its results may be optimistic.

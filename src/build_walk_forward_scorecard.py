@@ -39,7 +39,7 @@ for fold_name, development_periods, test_period in folds:
 
     baseline = train["isFraud"].mean()
 
-    # Learn risk indicators from development data only.
+    # Fixed indicators; training risk ratios are reported for reference only.
     factor_rules = {}
 
     for column, category in [
@@ -65,7 +65,7 @@ for fold_name, development_periods, test_period in folds:
             "risk_ratio": risk_ratio
         }
 
-    # Apply the learned rules to the unseen test period.
+    # Apply equal-weight rules to the test period.
     test["risk_score"] = 0
 
     for column, rule in factor_rules.items():
@@ -85,7 +85,7 @@ for fold_name, development_periods, test_period in folds:
 
     all_test_results.append(test)
 
-    print(f"\n{fold_name} — TRAINING-LEARNED RULES")
+    print(f"\n{fold_name} — FIXED RULES (TRAINING RISK RATIOS)")
 
     for column, rule in factor_rules.items():
         print(
