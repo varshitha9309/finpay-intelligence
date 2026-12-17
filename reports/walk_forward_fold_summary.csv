@@ -1,0 +1,4 @@
+fold,development_periods,test_period,development_transactions,development_fraud,test_transactions,test_fraud,test_fraud_rate_percent
+Fold 1,"P1, P2, P3",P4,319934,10882,97625,3839,3.93
+Fold 2,"P1, P2, P3, P4",P5,417559,14721,83655,2828,3.38
+Fold 3,"P1, P2, P3, P4, P5",P6,501214,17549,89326,3114,3.49

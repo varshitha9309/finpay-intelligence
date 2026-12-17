@@ -1,0 +1,16 @@
+fold,review_capacity_percent,transactions_reviewed,expected_fraud_found,fraud_capture_percent,expected_precision_percent
+Fold 1,1,976,38.38,1,3.93
+Fold 1,2,1952,76.76,2,3.93
+Fold 1,5,4881,191.94,5,3.93
+Fold 1,10,9762,383.88,10,3.93
+Fold 1,15,14644,575.86,15,3.93
+Fold 2,1,837,28.3,1,3.38
+Fold 2,2,1673,56.56,2,3.38
+Fold 2,5,4183,141.41,5,3.38
+Fold 2,10,8366,282.82,10,3.38
+Fold 2,15,12548,424.19,15,3.38
+Fold 3,1,893,31.13,1,3.49
+Fold 3,2,1787,62.3,2,3.49
+Fold 3,5,4466,155.69,5,3.49
+Fold 3,10,8933,311.41,10,3.49
+Fold 3,15,13399,467.1,15,3.49

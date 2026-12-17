@@ -1,0 +1,4 @@
+fold,total_transactions,total_fraud,transactions_reviewed,fraud_found,review_percentage,fraud_capture_percentage,precision_percentage
+Fold 1,97625,3839,17216,2013,17.63,52.44,11.69
+Fold 2,83655,2828,13391,1333,16.01,47.14,9.95
+Fold 3,89326,3114,17097,1700,19.14,54.59,9.94

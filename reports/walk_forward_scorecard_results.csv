@@ -1,0 +1,13 @@
+fold,risk_level,transactions,fraud_transactions,average_score,fraud_rate_percent
+Fold 1,Low,66798,1179,0.0,1.77
+Fold 1,Moderate,13611,647,1.0,4.75
+Fold 1,High,8220,634,2.0,7.71
+Fold 1,Very High,8996,1379,3.213317029791018,15.33
+Fold 2,Low,57918,923,0.0,1.59
+Fold 2,Moderate,12346,572,1.0,4.63
+Fold 2,High,6614,432,2.0,6.53
+Fold 2,Very High,6777,901,3.2115980522355025,13.29
+Fold 3,Low,59084,949,0.0,1.61
+Fold 3,Moderate,13145,465,1.0,3.54
+Fold 3,High,9130,562,2.0,6.16
+Fold 3,Very High,7967,1138,3.208861553909878,14.28

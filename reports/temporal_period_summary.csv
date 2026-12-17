@@ -1,0 +1,7 @@
+Period,start_day,end_day,total_transactions,fraud_transactions,fraud_rate_percent
+P1,1,30,134339,3401,2.53
+P2,31,60,89399,3577,4.0
+P3,61,91,96196,3904,4.06
+P4,92,121,97625,3839,3.93
+P5,122,151,83655,2828,3.38
+P6,152,182,89326,3114,3.49

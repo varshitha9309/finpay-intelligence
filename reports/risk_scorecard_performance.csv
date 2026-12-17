@@ -1,0 +1,5 @@
+Risk_Level,total_transactions,fraud_transactions,average_risk_score,fraud_rate_percent,fraud_capture_percent
+Low,436703,8677,1.5695106285049565,1.99,41.99
+Moderate,60631,2170,30.89863271263875,3.58,10.5
+High,49614,3673,48.56804530979159,7.4,17.78
+Very High,43592,6143,70.72364195265186,14.09,29.73
