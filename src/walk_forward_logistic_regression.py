@@ -73,7 +73,7 @@ preprocessor = ColumnTransformer(
         (
             "categorical",
             Pipeline([
-                ("imputer", SimpleImputer(strategy="most_frequent")),
+                ("imputer", SimpleImputer(strategy="constant", fill_value="Unknown")),
                 ("encoder", OneHotEncoder(
                     handle_unknown="ignore",
                     min_frequency=100,
