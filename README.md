@@ -108,6 +108,6 @@ Evaluation focuses on:
 
 ## Author
 
-**Varshitha Lokasali**
+**Varshitha Lokasani**
 
 B.Tech — Artificial Intelligence and Data Science, 2027
