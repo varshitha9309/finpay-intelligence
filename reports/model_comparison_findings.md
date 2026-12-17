@@ -11,16 +11,16 @@ Both models were evaluated using three chronological walk-forward folds. Each mo
 
 | Review Capacity | Scorecard Fraud Capture (%) | Logistic Fraud Capture (%) | Scorecard Precision (%) | Logistic Precision (%) |
 |---|---:|---:|---:|---:|
-| 1% | 5.28 | 7.37 | 18.92 | 26.46 |
-| 2% | 10.30 | 14.14 | 18.47 | 25.31 |
-| 5% | 21.18 | 26.71 | 15.23 | 19.19 |
-| 10% | 37.15 | 41.17 | 13.38 | 14.82 |
-| 15% | 46.58 | 51.99 | 11.19 | 12.49 |
+| 1% | 5.28 | 7.93 | 18.92 | 8.37 |
+| 2% | 10.30 | 14.51 | 18.47 | 26.03 |
+| 5% | 21.18 | 27.16 | 15.23 | 19.52 |
+| 10% | 37.15 | 41.93 | 13.38 | 15.11 |
+| 15% | 46.58 | 52.61 | 11.19 | 12.64 |
 
 ## 4. Key Findings
 - Logistic Regression achieved higher average fraud capture at all five review capacities.
 - Logistic Regression also achieved higher average precision at all five capacities.
-- At 10% review capacity, Logistic Regression captured 41.17% of fraud cases compared with 37.15% for the scorecard.
+- At 10% review capacity, Logistic Regression captured 41.93% of fraud cases compared with 37.15% for the scorecard.
 - The rule-based scorecard remains useful because its risk indicators are straightforward to explain to business stakeholders.
 - Increasing review capacity increases fraud capture but reduces precision.
 
