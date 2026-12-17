@@ -75,9 +75,9 @@ At a 10% investigation capacity:
 |---|---:|
 | Random review baseline | 10.00% |
 | Rule-based scorecard | 37.15% |
-| Logistic Regression | 41.17% |
+| Logistic Regression | 41.93% |
 
-Logistic Regression achieved approximately 4.02 percentage points higher fraud capture than the rule-based scorecard at this capacity.
+Logistic Regression achieved approximately 4.78 percentage points higher fraud capture than the rule-based scorecard at this capacity.
 
 These are historical, offline evaluation results—not proof of fraud prevented or actual financial savings.
 
