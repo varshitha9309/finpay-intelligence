@@ -11,7 +11,7 @@ Both models were evaluated using three chronological walk-forward folds. Each mo
 
 | Review Capacity | Scorecard Fraud Capture (%) | Logistic Fraud Capture (%) | Scorecard Precision (%) | Logistic Precision (%) |
 |---|---:|---:|---:|---:|
-| 1% | 5.28 | 7.93 | 18.92 | 8.37 |
+| 1% | 5.28 | 7.93 | 18.92 | 28.37 |
 | 2% | 10.30 | 14.51 | 18.47 | 26.03 |
 | 5% | 21.18 | 27.16 | 15.23 | 19.52 |
 | 10% | 37.15 | 41.93 | 13.38 | 15.11 |
